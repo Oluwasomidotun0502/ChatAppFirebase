@@ -1,0 +1,21 @@
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyCGHUwkgYvx48ILIulev2_sIozqvMo5MZE",
+  authDomain: "brainwavechatapp.firebaseapp.com",
+  projectId: "brainwavechatapp",
+  storageBucket: "brainwavechatapp.firebasestorage.app",
+  messagingSenderId: "49555276562",
+  appId: "1:49555276562:web:73365a1ed0e4f840ace9cb",
+  measurementId: "G-NDV0F8EVZN"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
